@@ -1,10 +1,5 @@
 """
-Tkinter prototype - kept as simple as possible, same spirit as main.py:
-plain functions, no classes, no frame/controller machinery. One Tk window
-is created once; each "screen" is just a function that clears the window
-and draws new widgets into it - the GUI equivalent of main.py's menu loop
-calling one function per screen.
-
+Tkinter prototype 
 Reuses the SAME db.py data-access layer as app.py and main.py. If this
 works without touching db.py at all, it's live proof of the three-layer
 design claim in the IA - the interface can change without the database
